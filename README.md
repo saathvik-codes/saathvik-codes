@@ -13,7 +13,7 @@ tenant isolation that can't leak, stores that can't lose data on a crash. If
 it hasn't been tested against failure, I don't consider it done.
 
 <!--NOW-->
-Right now: working in [`OnRoad`](https://github.com/saathvik-codes/OnRoad), latest commit: “Fix crash when clearing or opening the compare tray” (08 Dec 2026, 14:36 UTC).
+Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounsel), latest commit: “Refresh live data snapshot” (09 Dec 2026, 16:43 UTC).
 <!--/NOW-->
 
 ## Socials:
