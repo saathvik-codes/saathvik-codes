@@ -4,7 +4,7 @@
 </p>
 
 <p align="center"><!--TYPING-->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=QuorumDB%3A+17%2C658+concurrent+writes;AetherFlow%3A+8-byte+RBFTP+header;OnRoad%3A+36+States+%26+UTs;Switchboard+AI%3A+93%25+test+accuracy+%2898.4%25+top-3%29;QueryMind%3A+1%2C041%2C670+real+retail+rows;Pulse%3A+%C2%A317.7M+revenue;Hybrid+Gateway+%26+RBAC%3A+Semantic+cache" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=QuorumDB%3A+17%2C658+writes;AetherFlow%3A+8-byte+RBFTP+header;OnRoad%3A+36+States+%26+UTs;Switchboard+AI%3A+93%25+test+accuracy+%2898.4%25+top-3%29;QueryMind%3A+1%2C041%2C670+real+retail+rows;Pulse%3A+%C2%A317.7M+revenue;Hybrid+LLM+Gateway+%26+RBAC%3A+Cache+lookup+1%2C334+ms+%E2%86%92%E2%80%A6" />
 <!--/TYPING-->
 </p>
 
@@ -13,7 +13,7 @@ tenant isolation that can't leak, stores that can't lose data on a crash. If
 it hasn't been tested against failure, I don't consider it done.
 
 <!--NOW-->
-Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounsel), latest commit: “Refresh live data snapshot” (13 Dec 2026, 17:42 UTC).
+Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounsel), latest commit: “Refresh live data snapshot” (14 Dec 2026, 19:14 UTC).
 <!--/NOW-->
 
 ## Socials:
@@ -23,14 +23,14 @@ Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounse
 
 # Tech Stack:
 <!--TECH-->
-![Python](assets/badges/python.svg) ![FastAPI](assets/badges/fastapi.svg) ![Go](assets/badges/go.svg) ![Java](assets/badges/java.svg) ![TypeScript](assets/badges/typescript.svg) ![Next.js](assets/badges/next-js.svg) ![C++](assets/badges/c-.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![LangChain](assets/badges/langchain.svg) ![DuckDB](assets/badges/duckdb.svg) ![Docker](assets/badges/docker.svg) ![Kotlin](assets/badges/kotlin.svg) ![Flask](assets/badges/flask.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![PostgreSQL](assets/badges/postgresql.svg)
+![Python](assets/badges/python.svg) ![FastAPI](assets/badges/fastapi.svg) ![Go](assets/badges/go.svg) ![Java](assets/badges/java.svg) ![TypeScript](assets/badges/typescript.svg) ![Next.js](assets/badges/next-js.svg) ![LangChain](assets/badges/langchain.svg) ![C++](assets/badges/c-.svg) ![JavaScript](assets/badges/javascript.svg) ![Kotlin](assets/badges/kotlin.svg) ![React](assets/badges/react.svg) ![DuckDB](assets/badges/duckdb.svg) ![Docker](assets/badges/docker.svg) ![Flask](assets/badges/flask.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![PostgreSQL](assets/badges/postgresql.svg)
 <!--/TECH-->
 
 ### Projects worth a look
 
 <!--PROJECTS-->
 
-**[QuorumDB](https://github.com/saathvik-codes/quorumdb)** — 17,658 concurrent writes · 0 failures under node-kills · ~2s failover.
+**[QuorumDB](https://github.com/saathvik-codes/quorumdb)** — 17,658 writes · 0 failed while random nodes were killed · ~2s leader failover.
 
 **[AetherFlow](https://github.com/saathvik-codes/aetherflow)** — 8-byte RBFTP header · RFC 1071 checksums · SHA-256 verified.
 
@@ -38,11 +38,11 @@ Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounse
 
 **[Switchboard AI](https://github.com/saathvik-codes/switchboard-ai)** — 93% test accuracy (98.4% top-3) · Eval pass rate 67% → 83%.
 
-**[QueryMind](https://github.com/saathvik-codes/querymind)** — 1,041,670 real retail rows · read-only SQL guard. [Live site](https://querymind-eta-six.vercel.app).
+**[QueryMind](https://github.com/saathvik-codes/querymind)** — 1,041,670 real retail rows · read-only SQL guard · SQL always shown. [Live site](https://querymind-eta-six.vercel.app).
 
-**[Pulse](https://github.com/saathvik-codes/pulse-customer-intelligence)** — £17.7M revenue · 36,969 orders segmented. [Live site](https://pulse-intel-red.vercel.app).
+**[Pulse](https://github.com/saathvik-codes/pulse-customer-intelligence)** — £17.7M revenue · 36,969 orders · 5,878 customers segmented. [Live site](https://pulse-intel-red.vercel.app).
 
-**[Hybrid Gateway & RBAC](https://github.com/saathvik-codes/hybrid-llm-gateway)** — Semantic cache · local-first routing · role-scoped RAG with PII guard.
+**[Hybrid LLM Gateway & RBAC](https://github.com/saathvik-codes/hybrid-llm-gateway)** — Cache lookup 1,334 ms → 1 ms over 5,000 entries · 61 tests in CI.
 
 <!--/PROJECTS-->
 
