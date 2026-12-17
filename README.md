@@ -4,7 +4,7 @@
 </p>
 
 <p align="center"><!--TYPING-->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=QuorumDB%3A+17%2C658+writes;AetherFlow%3A+8-byte+RBFTP+header;OnRoad%3A+36+States+%26+UTs;Switchboard+AI%3A+93%25+test+accuracy+%2898.4%25+top-3%29;QueryMind%3A+1%2C041%2C670+real+retail+rows;Pulse%3A+%C2%A317.7M+revenue;Hybrid+LLM+Gateway+%26+RBAC%3A+Cache+lookup+1%2C334+ms+%E2%86%92%E2%80%A6;mcpwall%3A+10%2F10+attack+replays+stopped+%2810%2F10+ran%E2%80%A6;Citewise%3A+11%2F11+eval+cases+%28grounded+answers+and%E2%80%A6" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=QuorumDB%3A+17%2C658+writes;AetherFlow%3A+8-byte+RBFTP+header;OnRoad%3A+36+States+%26+UTs;Switchboard+AI%3A+93%25+test+accuracy+%2898.4%25+top-3%29;QueryMind%3A+1%2C041%2C670+real+retail+rows;Pulse%3A+%C2%A317.7M+revenue;Hybrid+LLM+Gateway+%26+RBAC%3A+Cache+lookup+1%2C334+ms+%E2%86%92%E2%80%A6;mcpwall%3A+10%2F10+attack+replays+stopped+%2810%2F10+ran%E2%80%A6;Citewise%3A+11%2F11+eval+cases+%28grounded+answers+and%E2%80%A6;Lakehouse+ETL%3A+9.55M+trips+loaded" />
 <!--/TYPING-->
 </p>
 
@@ -13,7 +13,7 @@ tenant isolation that can't leak, stores that can't lose data on a crash. If
 it hasn't been tested against failure, I don't consider it done.
 
 <!--NOW-->
-Right now: working in [`Portfolio-Showcase`](https://github.com/saathvik-codes/Portfolio-Showcase), latest commit: “fix: Instagram handle” (17 Dec 2026, 06:47 UTC).
+Right now: working in [`Sunny-Personalised-Voice-Assistant`](https://github.com/saathvik-codes/Sunny-Personalised-Voice-Assistant), latest commit: “Sunny 2.0: rewrite as a live, tool-using voice assistant” (17 Dec 2026, 13:20 UTC).
 <!--/NOW-->
 
 ## Socials:
@@ -47,6 +47,8 @@ Right now: working in [`Portfolio-Showcase`](https://github.com/saathvik-codes/P
 **[mcpwall](https://github.com/saathvik-codes/mcpwall)** — 10/10 attack replays stopped (10/10 ran without it) · 7/7 normal tasks pass · 48 tests.
 
 **[Citewise](https://github.com/saathvik-codes/citewise)** — 11/11 eval cases (grounded answers and correct refusals) · 16 tests · runs fully offline.
+
+**[Lakehouse ETL](https://github.com/saathvik-codes/lakehouse-etl)** — 9.55M trips loaded · 451K quarantined with reasons · 83 tests.
 
 <!--/PROJECTS-->
 
