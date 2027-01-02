@@ -13,7 +13,7 @@ tenant isolation that can't leak, stores that can't lose data on a crash. If
 it hasn't been tested against failure, I don't consider it done.
 
 <!--NOW-->
-Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounsel), latest commit: “Refresh live data snapshot” (01 Jan 2027, 11:04 UTC).
+Right now: working in [`flint`](https://github.com/saathvik-codes/flint), latest commit: “Add new web OAuth client ID to GOOGLE_CLIENT_IDS” (02 Jan 2027, 07:02 UTC).
 <!--/NOW-->
 
 ## Socials:
@@ -23,7 +23,7 @@ Right now: working in [`Unicounsel`](https://github.com/saathvik-codes/Unicounse
 
 # Tech Stack:
 <!--TECH-->
-![Python](assets/badges/python.svg) ![FastAPI](assets/badges/fastapi.svg) ![Go](assets/badges/go.svg) ![Java](assets/badges/java.svg) ![LangChain](assets/badges/langchain.svg) ![TypeScript](assets/badges/typescript.svg) ![Next.js](assets/badges/next-js.svg) ![Docker](assets/badges/docker.svg) ![C++](assets/badges/c-.svg) ![JavaScript](assets/badges/javascript.svg) ![Kotlin](assets/badges/kotlin.svg) ![React](assets/badges/react.svg) ![DuckDB](assets/badges/duckdb.svg) ![Flask](assets/badges/flask.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![PostgreSQL](assets/badges/postgresql.svg)
+![Python](assets/badges/python.svg) ![FastAPI](assets/badges/fastapi.svg) ![Go](assets/badges/go.svg) ![Java](assets/badges/java.svg) ![LangChain](assets/badges/langchain.svg) ![TypeScript](assets/badges/typescript.svg) ![Next.js](assets/badges/next-js.svg) ![Kotlin](assets/badges/kotlin.svg) ![Docker](assets/badges/docker.svg) ![C++](assets/badges/c-.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![DuckDB](assets/badges/duckdb.svg) ![Flask](assets/badges/flask.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![PostgreSQL](assets/badges/postgresql.svg)
 <!--/TECH-->
 
 ### Projects worth a look
